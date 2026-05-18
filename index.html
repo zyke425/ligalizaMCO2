@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Social Issues in Our Society in the IT Era</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark">
+  <div class="page-bg" aria-hidden="true">
+    <svg class="curve-svg" viewBox="0 0 1200 900" preserveAspectRatio="none">
+      <path d="M-50 120 C 200 40, 380 260, 650 160 S 1050 100, 1250 250" />
+      <path d="M-80 180 C 160 90, 360 330, 620 210 S 1030 150, 1240 320" />
+      <path d="M-80 250 C 170 140, 350 430, 630 290 S 1030 220, 1240 420" />
+      <path d="M-80 320 C 160 200, 350 520, 630 360 S 1030 280, 1240 520" />
+      <path d="M-80 390 C 170 250, 340 620, 630 430 S 1030 360, 1240 620" />
+    </svg>
+    <div class="network" id="networkDots"></div>
+  </div>
+
+  <main class="poster">
+    <header class="poster-header reveal">
+      <div class="robot-wrap" aria-hidden="true">
+        <div class="robot">
+          <div class="r-antenna"></div>
+          <div class="r-head">
+            <span class="r-eye"></span>
+            <span class="r-eye"></span>
+          </div>
+          <div class="r-body"></div>
+          <div class="r-arm left"></div>
+          <div class="r-arm right"></div>
+          <div class="r-leg left"></div>
+          <div class="r-leg right"></div>
+        </div>
+      </div>
+
+      <div class="title-wrap">
+        <h1>SOCIAL ISSUES IN OUR<br />SOCIETY IN THE IT ERA</h1>
+        <p class="subtitle">A cyber-era snapshot of urgent digital challenges</p>
+      </div>
+    </header>
+
+    <section class="controls reveal" aria-label="Filter social issues">
+      <div class="filter-buttons" role="group" aria-label="Issue category filters">
+        <button class="filter-btn active" data-filter="all" aria-label="Show all categories">All</button>
+        <button class="filter-btn" data-filter="privacy" aria-label="Show privacy issues">Privacy</button>
+        <button class="filter-btn" data-filter="online behavior" aria-label="Show online behavior issues">Online Behavior</button>
+        <button class="filter-btn" data-filter="access" aria-label="Show access issues">Access</button>
+        <button class="filter-btn" data-filter="information" aria-label="Show information issues">Information</button>
+      </div>
+
+      <div class="tool-row">
+        <label for="searchInput" class="visually-hidden">Search issue content</label>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search issue title or content..."
+          aria-label="Search issue title or content"
+        />
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle light and dark theme">Switch to Light Tech Mode</button>
+      </div>
+
+      <p id="statusText" class="status-text" aria-live="polite">Showing 4 of 4 social issues</p>
+    </section>
+
+    <section class="issues top-grid" aria-label="Top social issue panels">
+      <article
+        class="issue-card top-card reveal"
+        tabindex="0"
+        data-category="privacy"
+        data-title="Privacy and Data Security"
+      >
+        <div class="panel-title">Privacy and Data Security</div>
+        <p><strong>Issue:</strong> Massive collection, sharing, and misuse of personal data by apps, companies, and platforms.</p>
+        <p><strong>Facts:</strong> 78% of users worry about their data being sold or leaked. Identity theft and cyber fraud increased by 40% in the last 3 years.</p>
+        <p><strong>Impact:</strong> Loss of trust, financial loss, and risk to personal safety.</p>
+
+        <div class="expand-area" aria-hidden="true">
+          <p><strong>Why it matters:</strong> Personal data can be used to manipulate, target, or exploit people without their consent.</p>
+          <p><strong>Real-life example:</strong> A leaked account database lets attackers reset passwords and take over banking profiles.</p>
+          <p><strong>Simple solution:</strong> Use strong unique passwords, enable 2-factor authentication, and limit app permissions.</p>
+        </div>
+      </article>
+
+      <article
+        class="issue-card top-card reveal"
+        tabindex="0"
+        data-category="online behavior"
+        data-title="Cyberbullying and Online Harassment"
+      >
+        <div class="panel-title">Cyberbullying and Online Harassment</div>
+        <p><strong>Issue:</strong> Bullying, hate speech, threats, and shaming on social media, forums, and messaging apps.</p>
+        <p><strong>Facts:</strong> 1 in 3 teens experience cyberbullying. 60% do not report it due to fear or feeling helpless.</p>
+        <p><strong>Impact:</strong> Anxiety, depression, low self-esteem, trauma, and even self-harm.</p>
+
+        <div class="expand-area" aria-hidden="true">
+          <p><strong>Why it matters:</strong> Digital attacks follow victims 24/7 and can deeply affect mental health and school/work performance.</p>
+          <p><strong>Real-life example:</strong> A student gets repeatedly mocked in group chats, then avoids class and social activities.</p>
+          <p><strong>Simple solution:</strong> Report abusive accounts, keep evidence, block offenders, and build supportive moderation systems.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="icon-row reveal" aria-label="Visual issue icons">
+      <div class="icon-circle lock-pulse" title="Privacy and security lock icon" aria-label="Privacy and security lock icon" role="img">
+        <span class="big-icon">🔒</span>
+      </div>
+
+      <div class="icon-circle" title="AI and data face icon" aria-label="AI and data face icon" role="img">
+        <svg viewBox="0 0 100 100" class="face-icon" aria-hidden="true">
+          <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3" />
+          <rect x="30" y="25" width="40" height="50" rx="18" ry="18" fill="none" stroke="currentColor" stroke-width="3" />
+          <circle cx="42" cy="45" r="4" fill="currentColor" />
+          <circle cx="58" cy="45" r="4" fill="currentColor" />
+          <path d="M38 60 Q50 70 62 60" fill="none" stroke="currentColor" stroke-width="3" />
+          <path d="M20 20 L30 30 M80 20 L70 30 M20 80 L30 70 M80 80 L70 70" stroke="currentColor" stroke-width="3" />
+        </svg>
+      </div>
+
+      <div class="icon-circle" title="Cybersecurity hacker screen icon" aria-label="Cybersecurity hacker screen icon" role="img">
+        <span class="big-icon">🕶️💻</span>
+      </div>
+
+      <div class="icon-circle fake-blink" title="Fake news icon" aria-label="Fake news icon" role="img">
+        <span class="fake-chip">FAKE NEWS ⚠</span>
+      </div>
+    </section>
+
+    <section class="issues bottom-grid" aria-label="Bottom social issue panels">
+      <article
+        class="issue-card reveal"
+        tabindex="0"
+        data-category="access"
+        data-title="Digital Divide and Inequality"
+      >
+        <div class="panel-title">Digital Divide and Inequality</div>
+        <p><strong>Issue:</strong> Many people still lack internet, devices, or digital skills.</p>
+        <p><strong>Fact:</strong> 37% of the world still has no internet access.</p>
+        <p><strong>Impact:</strong> Fewer chances for education, jobs, and growth.</p>
+
+        <div class="expand-area" aria-hidden="true">
+          <p><strong>Why it matters:</strong> Without digital access, communities are locked out of modern education and economic opportunity.</p>
+          <p><strong>Real-life example:</strong> Learners in remote areas miss online classes because home internet is unreliable or unavailable.</p>
+          <p><strong>Simple solution:</strong> Expand affordable broadband, public Wi-Fi, and local digital skills training.</p>
+        </div>
+      </article>
+
+      <article
+        class="issue-card reveal"
+        tabindex="0"
+        data-category="information"
+        data-title="Misinformation and Fake News"
+      >
+        <div class="panel-title">Misinformation and Fake News</div>
+        <p><strong>Issue:</strong> False or misleading content spreads quickly on the internet.</p>
+        <p><strong>Facts:</strong> Fake news spreads 6x faster than real news, and 70% of people struggle to tell what is real.</p>
+        <p><strong>Impact:</strong> Leads to confusion, bad decisions, conflict, and harm to reputations and safety.</p>
+
+        <div class="expand-area" aria-hidden="true">
+          <p><strong>Why it matters:</strong> Misinformation can affect health choices, elections, and public safety in a short time.</p>
+          <p><strong>Real-life example:</strong> A fake emergency post goes viral and causes panic before officials can correct it.</p>
+          <p><strong>Simple solution:</strong> Check trusted sources, read beyond headlines, and pause before sharing.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="quote-box reveal" aria-label="Digital responsibility quote">
+      <blockquote>
+        “Technology is powerful — but we must use it responsibly, fairly, and safely. Build a better digital society: Protect privacy, verify facts, respect others, and ensure no one is left behind.”
+      </blockquote>
+    </section>
+
+    <section class="rep-box reveal" aria-label="Representative names">
+      <h2>Representative Name:</h2>
+      <ul>
+        <li>Ligaliza, Jurado Samantha Faye</li>
+        <li>Sayawan, Calimutan Fritzie Ann</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
